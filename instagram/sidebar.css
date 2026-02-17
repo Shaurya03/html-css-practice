@@ -1,0 +1,94 @@
+.sidebar{
+  width: 72px;
+  height: 100vh;
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 20px 12px;
+  background-color: black;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  transition: width 0,25s ease;
+}
+
+.sidebar:hover{
+  width: 220px;
+  z-index: 100;
+}
+
+.sidebar-link{
+  gap: 14px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 8px;
+  padding: 8px 10px;
+  font-size: 15px;
+  cursor: pointer;
+  border-radius: 8px;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar-link:hover{
+  background-color: rgba(255,255,255,0.1);
+}
+
+.sidebar-insta-logo{
+  border-radius: 8px;
+  width: 43px;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.sidebar-insta-logo:hover{
+  background-color: rgba(255,255,255,0.1);
+}
+
+.sidebar-icons{
+  display: block;
+  height: 24px;
+  width: 24px;
+  flex-shrink: 0;
+}
+
+.sidebar-profile{
+  height: 30px;
+  width: 30px;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.label{
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  white-space: nowrap;
+  pointer-events: none;
+  transform: translateX(8px);
+}
+
+.sidebar:hover .label{
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateX(0);
+}
+
+.message-tooltip-container{
+  position: relative;
+}
+
+.message-tooltip{
+  position: absolute;
+  background-color: #FA3847;
+  color: white;
+  font-size: 11px;
+  border-radius: 40%;
+  padding: 3px 5px;
+  top: -9px;
+  right: -12px;
+  border: 2px solid black;
+}

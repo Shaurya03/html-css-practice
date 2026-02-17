@@ -1,0 +1,230 @@
+.post-container{
+  margin-left: 200px;
+  margin-top: 50px;
+  width: 470px;
+}
+
+.profile-container{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1px 20px;
+  margin-bottom: 10px;
+}
+
+.post-profile{
+display: flex;
+align-items: center;
+}
+
+.post-profile div{
+  cursor: pointer;
+}
+
+.post-profile-photo{
+  height: 30px;
+  width: 30px;
+  object-fit: cover;
+  border-radius: 15px;
+  margin-right: 10px;
+  cursor: pointer;
+}
+
+.verified-icon{
+  height: 15px;
+  width: 15px;
+  object-fit: cover;
+  vertical-align: -4px;
+}
+
+.post-time{
+  color: grey;
+  display: flex;
+  cursor: pointer;
+}
+
+.post-time a{
+  text-decoration: none;
+}
+
+.post-menu{
+  width: 23px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: width 0.15s ease;
+}
+
+.post-menu:hover{
+  width: 25px;
+}
+
+.post-image{
+  border-radius: 10px;
+  width: 100%;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.post-interaction{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 4px 10px;
+  margin-bottom: 8px;
+}
+
+.interact{
+  display: flex;
+  gap: 10px;
+}
+
+.interact-img{
+  height: 25px;
+  width: 25px;
+  cursor: pointer;
+  transition: height,width 0.15s ease;
+}
+
+.interact-img:hover{
+  height: 26px;
+  width: 26px;
+  
+}
+
+.save-img{
+  height: 25px;
+  width: 25px;
+  cursor: pointer;
+  transition: height,width 0.15s ease;
+}
+
+.save-img:hover{
+  height: 26px;
+  width: 26px;
+}
+
+.likes{
+  display: flex;
+  padding: 1px 10px;
+  margin-bottom: 5px;
+}
+
+.likes img{
+  height: 15px;
+  width: 15px;
+  border-radius: 8px;
+}
+
+.right-photo{
+  margin-left: -10px;
+  margin-right: 5px;
+}
+
+.likes div{
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.caption{
+  width: 450px;
+  font-size: 14px;
+  line-height: 1.5;
+  color: white;
+  padding: 2px 10px;
+}
+
+.caption-profile{
+  font-weight: bold;
+  display: inline;
+  cursor: pointer;
+}
+
+.caption-verified{
+  height: 15px;
+  width: 15px;
+  vertical-align: -2px;
+  display: inline-block;
+  cursor: pointer;
+}
+
+.caption-text{
+  margin-right: 6px;
+  display: inline;
+  
+}
+
+.caption-tag{
+  color: rgb(58, 125, 233);
+  text-decoration: none;
+  display: inline;
+}
+
+.comments{
+  color: rgb(170, 160, 160);
+  font-size: 15px;
+  margin: 5px 10px;
+  cursor: pointer;
+}
+
+.add-comment{
+  display: flex;
+  justify-content: space-between;
+  padding: 2px 10px;
+}
+
+.add{
+  font-size: 14px;
+  color: rgb(170, 160, 160);
+}
+
+.emoji{
+  height: 12px;
+  width: 12px;
+  color: rgb(170, 160, 160);
+  cursor: pointer;
+}
+
+.profile-buttons{
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.share-button{
+  background-color: rgb(58, 125, 233);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 145px;
+  font-size: 15px;
+  padding: 5px 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  cursor: pointer;
+}
+
+.share-button:hover{
+  background-color: rgb(44, 96, 178);
+}
+
+.following-button{
+  background-color: rgb(48, 44, 44);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  width: 145px;
+  padding: 9px 10px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.following-button:hover{
+  background-color: rgb(79, 72, 72);
+}
+
+.share-icon{
+  width: 20px;
+}

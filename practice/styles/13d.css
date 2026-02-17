@@ -1,0 +1,55 @@
+body{
+  height: 3000px;
+}
+
+div{
+  font-family: arial;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-left: 50px;
+  padding-right: 50px;
+  height: 60px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+}
+
+.photo{
+  height: 35px;
+  width: 35px;
+  border-radius: 20px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.left-section{
+  display: flex;
+  align-items: center;
+}
+
+.name{
+  font-weight: bold;
+  margin-left: 10px;
+}
+
+.add-friend{
+  background-color: rgb(29,95,240);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 5px;
+  padding: 10px 10px 10px 10px;
+}
+
+.message{
+  background-color: rgb(220,220,220);
+  font-weight: bold;
+  padding: 10px 15px 10px 15px;
+  border: none;
+  border-radius: 5px;
+}

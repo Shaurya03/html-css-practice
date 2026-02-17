@@ -1,0 +1,60 @@
+p{
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: arial;
+}
+
+.profile{
+  box-shadow: 0 0 6px rgba(0,0,0,0.3);
+}
+
+.bojack{
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.name{
+  font-weight: bold;
+  margin-top: 5px;
+  margin-left: 5px;
+  margin-bottom: 4px;
+}
+
+.mutuals{
+  font-size: 12px;
+  color: grey;
+  margin-top: 5px;
+}
+
+.add{
+  background-color: rgb(29,155,240);
+  color: white;
+  padding: 7px 10px;
+  border: none;
+  border-radius: 5px;
+  margin-left: 5px;
+  margin-bottom: 5px;
+  margin-top: 7px;
+  cursor: pointer;
+}
+
+.mutual-grid{
+  display: grid;
+  grid-template-columns: 35px 1fr;
+}
+
+.mutual-photo{
+  width: 25px;
+  height: 25px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-left: 4px;
+}
+
+.profile-grid{
+  display: grid;
+  grid-template-columns: 150px 150px 150px;
+  column-gap: 20px;
+}

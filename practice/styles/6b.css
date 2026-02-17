@@ -1,0 +1,16 @@
+.search{
+        border-radius: 5px;
+        padding: 10px 10px;
+        border-width: 1px;
+        border-color: rgb(196, 191, 191);
+        margin-right: 20px;
+      }
+
+      .search-bar{
+        border: none;
+        box-shadow: 5px 5px 5px rgba(0,0,0,0.15);
+        padding: 10px 10px;
+        width: 300px;
+        border-radius: 30px;
+        margin-right: 20px;
+      }

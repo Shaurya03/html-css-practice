@@ -1,0 +1,15 @@
+.service{
+  font-family: arial;
+  font-size: 20px;
+}
+
+.feedback{
+  border-color: rgb(200,200,200);
+  display: inline-block;
+  padding-left: 15px;
+  padding-bottom: 20px;
+  width: 350px;
+  border-width: 1px;
+  border-style: solid;
+
+}

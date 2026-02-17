@@ -1,0 +1,77 @@
+.tahoma{
+    font-family: tahoma;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 30px;
+  }
+
+  .biggest{
+    font-family: arial;
+    font-size: 20px;
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+
+  .sale{
+    font-family: arial;
+    font-size: 14px;
+    font-style: italic;
+    margin-top: 0;
+    color: red;
+    margin-bottom: 30px;
+  }
+
+    .html{
+      font-family: verdana;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 6px;
+    }
+
+    .beginner{
+      font-family: verdana;
+      color: gray;
+      font-size: 14px;
+      margin-top: 0;
+      margin-bottom: 20px;
+    }
+
+    .skills{
+      font-size: 14px;
+      font-family: verdana;
+      width: 280px;
+      margin-top: 0;
+    }
+
+    .get_started{
+      background-color: rgb(14, 77, 14);
+      color: white;
+      font-family: verdana;
+      border: none;
+      border-radius: 5px;
+      padding: 5px 10px;
+      margin-bottom: 30px;
+    }
+
+    .shopping{
+      font-family: arial;
+      font-size: 25px;
+      text-align: center;
+      font-weight: bold;
+      margin-bottom: 15px;
+      
+    }
+
+    .work{
+      font-family: arial;
+      font-size: 14px;
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .learn{
+      font-family: arial;
+      color: blue;
+      text-align: center;
+      font-size: 14px;
+    }

@@ -1,0 +1,37 @@
+.container{
+  position: relative;
+  display: inline-block;
+  font-family: arial;
+}
+
+.shirt{
+  height: 300px;
+  width: 300px;
+  object-fit: cover;
+}
+
+.discount{
+  position: absolute;
+  background-color: black;
+  color: white;
+  padding: 5px 5px;
+  top: 5px;
+  right: 0;
+}
+
+.blur{
+  position: absolute;
+  width: 300px;
+  height: 100px;
+  background-color: rgba(255,255,255,0.7);
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add{
+  border-style: solid;
+  padding: 10px 20px;
+  border-color: black;
+}

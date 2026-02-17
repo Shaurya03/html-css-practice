@@ -1,0 +1,31 @@
+div{
+  font-family: arial;
+}
+
+.container{
+  width: 300px;
+  border-style: solid;
+  border-width: 1px;
+  border-color: rgb(200,200,200);
+  border-radius: 2px;
+  padding: 10px 5px;
+}
+
+
+.flexbox{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 6px 12px;
+
+}
+
+.notifications{
+  background-color: rgb(20,105,255);
+  color: white;
+  padding: 3px 10px;
+  border: none;
+  border-radius: 20px;
+  font-weight: bold;
+}

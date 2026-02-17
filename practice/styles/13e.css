@@ -1,0 +1,62 @@
+body{
+  height: 3000px;
+}
+
+div{
+  font-family: arial;
+}
+
+
+.first-sidebar{
+  background-color: rgb(40, 38, 38);
+  position: fixed;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: 70px;
+  padding: 15px 10px 10px 10px;
+}
+
+.photo{
+  height: 50px;
+  width: 50px;
+  border-radius: 25px;
+  object-fit: cover;
+  margin-bottom: 10px;
+}
+
+.second-sidebar{
+  background-color: rgb(74, 69, 69);
+  position: fixed;
+  top: 0;
+  left: 70px;
+  bottom: 0;
+  width: 200px;
+  padding: 15px 15px 15px 15px;
+}
+
+.header{
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 10px;
+  align-items: center;
+}
+
+.info{
+  color: white;
+  font-size: 14px;
+}
+
+.add-sign{
+  color: rgb(151, 145, 145);
+  font-size: 25px;
+}
+
+.channel{
+  font-size: 14px;
+  color: rgb(151, 145, 145);
+  margin-bottom: 15px;
+}
+
+
+

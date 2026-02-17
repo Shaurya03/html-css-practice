@@ -1,0 +1,32 @@
+.name{
+  padding: 10px 10px;
+  width: 100px;
+  border-width: 1px;
+  border-radius: 5px;
+  border-style: solid;
+  border-color: rgb(200,200,200);
+  margin-bottom: 10px;
+
+}
+
+.email{
+  display: block;
+  padding: 10px 10px;
+  width: 225px;
+  border-width: 1px;
+  border-radius: 5px;
+  border-color: rgb(200,200,200);
+  border-style: solid;
+  margin-bottom: 10px;
+}
+
+.signup{
+  width: 225px;
+  background-color: rgb(29,155,240);
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  cursor: pointer;
+}

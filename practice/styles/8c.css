@@ -1,0 +1,23 @@
+p{
+  margin-top: 0;
+  margin-bottom: 0;
+  font-family: arial;
+}
+
+.youtube{
+  background-color: rgba(32, 30, 30, 0.932);
+  display: inline-block;
+  width: 370px;
+  padding: 20px 15px;
+}
+
+.install{
+  font-size: 25px;
+  font-weight: bold;
+  color: white;
+  margin-bottom: 10px;
+}
+
+.info{
+  color: rgb(193, 184, 184);
+}

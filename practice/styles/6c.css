@@ -1,0 +1,24 @@
+.email{
+        color: grey;
+        font-size: 11px;
+        margin-bottom: 5px;
+      }
+
+      .bar{
+        border-width: 2px;
+        width: 250px;
+        border-style: solid;
+        padding: 5px;
+        border-radius: 5px;
+      }
+
+      .agree{
+        background-color: rgb(79, 79, 216);
+        color: white;
+        padding: 10px 20px;
+        border: none;
+        border-radius: 20px;
+        width: 250px;
+        margin-top: 10px;
+        cursor: pointer;
+      }
